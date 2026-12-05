@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>WoW: Forever Companion — Leveling, Talents, Dungeons &amp; Gold</title>
+  <title>WoW: Forever Companion — Djupguide (Leveling, Talents, Dungeons &amp; Gold)</title>
   <meta name="theme-color" content="#0b0e14" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -39,7 +39,7 @@
     header {
       background: radial-gradient(circle at top, #1f2739 0%, #0b0e14 85%);
       border-bottom: 1px solid var(--border-gold);
-      padding: 20px 16px 14px;
+      padding: 18px 16px 14px;
       text-align: center;
       position: sticky;
       top: 0;
@@ -50,20 +50,20 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 0 auto 8px;
       gap: 10px;
       flex-wrap: wrap;
     }
     .brand-block { text-align: left; }
     header h1 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       color: var(--gold);
       letter-spacing: 0.5px;
       text-shadow: 0 2px 10px rgba(230, 184, 76, 0.25);
     }
     header p {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -74,7 +74,7 @@
       padding: 8px 14px;
       border-radius: 999px;
       font-weight: 800;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -87,7 +87,7 @@
       justify-content: center;
       flex-wrap: wrap;
       margin-top: 10px;
-      max-width: 1180px;
+      max-width: 1200px;
       margin-left: auto;
       margin-right: auto;
     }
@@ -95,9 +95,9 @@
       background: var(--bg-card);
       color: var(--text-muted);
       border: 1px solid #2b354b;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.18s ease;
@@ -109,7 +109,7 @@
       border-color: var(--gold);
       box-shadow: 0 0 12px rgba(230, 184, 76, 0.2);
     }
-    .container { max-width: 1180px; margin: 18px auto 0; padding: 0 16px; }
+    .container { max-width: 1200px; margin: 18px auto 0; padding: 0 16px; }
     .section { display: none; }
     .section.active { display: block; animation: fadeIn 0.2s ease; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
@@ -153,12 +153,13 @@
     .class-title { font-size: 1.4rem; font-weight: 800; }
     .race-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
     .pill {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       padding: 3px 9px;
       border-radius: 999px;
       background: #1e2638;
       border: 1px solid #33405c;
       color: var(--text-main);
+      font-weight: 600;
     }
     .pill.gold { border-color: var(--border-gold); color: var(--gold-light); background: #261e0f; }
     .pill.forever { border-color: #059669; color: #6ee7b7; background: #062c22; }
@@ -166,7 +167,7 @@
     .pill.horde { border-color: #dc2626; color: #fca5a5; background: #3f1111; }
     .pill.neutral { border-color: #9333ea; color: #d8b4fe; background: #2c1247; }
 
-    .spec-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .spec-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
     .spec-btn {
       background: var(--bg-card);
       border: 1px solid #2e384f;
@@ -179,12 +180,27 @@
     }
     .spec-btn.active { background: #273247; color: var(--gold-light); border-color: var(--gold); }
 
+    .spec-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .meta-box {
+      background: #182030;
+      border: 1px solid #2a354d;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.82rem;
+    }
+    .meta-box strong { color: var(--gold-light); display: block; margin-bottom: 3px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.4px; }
+
     .progress-bar-wrap {
       background: #0e121b;
       border-radius: 999px;
       height: 10px;
       overflow: hidden;
-      margin: 10px 0 16px;
+      margin: 8px 0 16px;
       border: 1px solid #283248;
     }
     .progress-bar-fill {
@@ -231,14 +247,14 @@
 
     .grid-cards {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 14px;
     }
     .card {
       background: var(--bg-card);
       border: 1px solid #2a344a;
       border-radius: var(--radius);
-      padding: 15px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -248,9 +264,18 @@
       background: linear-gradient(180deg, #132527 0%, #19202e 100%);
     }
     .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .card h3 { font-size: 1.02rem; color: var(--gold-light); }
-    .card p, .card li { font-size: 0.84rem; color: var(--text-muted); }
+    .card h3 { font-size: 1.03rem; color: var(--gold-light); }
+    .card p, .card li { font-size: 0.83rem; color: var(--text-muted); }
     .card ul { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+    .detail-strip {
+      background: #121722;
+      border: 1px solid #263045;
+      border-radius: 7px;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      color: var(--text-main);
+    }
+    .detail-strip span { color: var(--gold-light); font-weight: 700; }
 
     .filter-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
     .search-input, .select-input {
@@ -259,9 +284,9 @@
       color: var(--text-main);
       padding: 9px 12px;
       border-radius: 8px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
-    .search-input { flex: 1; min-width: 210px; }
+    .search-input { flex: 1; min-width: 200px; }
     .btn-small {
       background: #232c40;
       color: var(--text-main);
@@ -274,7 +299,7 @@
     .note-box {
       background: #1b2232;
       border-left: 3px solid var(--gold);
-      padding: 10px 14px;
+      padding: 11px 14px;
       border-radius: 0 8px 8px 0;
       font-size: 0.84rem;
       color: var(--text-main);
@@ -288,7 +313,7 @@
   <div class="header-top">
     <div class="brand-block">
       <h1>⚔️ WoW: Forever Companion</h1>
-      <p>Leveling-, talent-, dungeon-, goldfarming- &amp; profession-guide (1–60)</p>
+      <p>Komplett djupguide: Talents, Fraktioner, Dungeons, Goldfarming &amp; Professions</p>
     </div>
     <button class="install-btn" id="pwaInstallBtn" style="display:none;" onclick="triggerInstall()">📲 Installera App</button>
   </div>
@@ -296,32 +321,42 @@
     <button class="nav-tab active" data-tab="classes">Klasser &amp; Talents</button>
     <button class="nav-tab" data-tab="races">Raser &amp; Startzoner</button>
     <button class="nav-tab" data-tab="dungeons">Dungeons (13–60)</button>
-    <button class="nav-tab" data-tab="gold">Goldfarming &amp; Professions</button>
+    <button class="nav-tab" data-tab="gold">Goldfarming &amp; Platser</button>
+    <button class="nav-tab" data-tab="professions">Professions &amp; Craft</button>
     <button class="nav-tab" data-tab="tips">Legacy &amp; Forever-Tips</button>
   </nav>
 </header>
 
 <div class="container">
+  <!-- TAB 1: CLASSES -->
   <section id="tab-classes" class="section active">
     <div class="class-bar" id="classBar"></div>
     <div class="panel" id="classDetailPanel"></div>
   </section>
 
+  <!-- TAB 2: RACES -->
   <section id="tab-races" class="section">
     <div class="note-box">
-      <strong>Nytt i WoW: Forever:</strong> Den neutrala rasen <strong>Skyborne</strong> börjar på <em>Zephras Isle</em> (1–12) och väljer fraktion (High Order = Alliance, Windshaper = Horde). Dessutom finns nya kombinationer som <strong>Dwarf Shaman, Human Hunter, Gnome Priest, Undead Paladin, Troll Warlock</strong> och <strong>Orc Mage</strong>.
+      <strong>Raser &amp; Nya Klasskombinationer i WoW: Forever:</strong> Den neutrala rasen <strong>Skyborne</strong> börjar på <em>Zephras Isle</em> (1–12) och väljer fraktion vid nivå 12 (<em>High Order</em> = Alliance, <em>Windshaper</em> = Horde). Nya klasskombinationer inkluderar <strong>Dwarf Shaman, Human Hunter, Gnome Priest, Undead Paladin, Troll Warlock</strong> och <strong>Orc Mage</strong>.
     </div>
     <div class="grid-cards" id="racesGrid"></div>
   </section>
 
+  <!-- TAB 3: DUNGEONS -->
   <section id="tab-dungeons" class="section">
     <div class="note-box">
-      <strong>Dungeon-strategi i WoW: Forever:</strong> Mob-XP inne i dungeons är sänkt jämfört med Vanilla, men <strong>Dungeon Quests ger enorm XP</strong> och unika vapen/utrustning. Grönmarkerade instanser är <strong>helt nya i WoW: Forever</strong>.
+      <strong>Dungeon-strategi i WoW: Forever:</strong> Mob-XP inne i dungeons är sänkt jämfört med Vanilla för att motverka boosting, men <strong>Dungeon Quests ger massiv XP</strong> och starka blå vapen/rustningar. Hämta alltid alla quests innan du kliver in! Grönmarkerade instanser är <strong>helt nya i WoW: Forever</strong>.
     </div>
     <div class="filter-row">
-      <input type="text" id="dungeonSearch" class="search-input" placeholder="Sök dungeon, zon eller boss..." />
+      <input type="text" id="dungeonSearch" class="search-input" placeholder="Sök dungeon, zon, quest-hub eller loot..." />
+      <select id="dungeonFactionFilter" class="select-input">
+        <option value="all">Alla Fraktioner</option>
+        <option value="Alliance">Alliance / Bäst för Alliance</option>
+        <option value="Horde">Horde / Bäst för Horde</option>
+        <option value="Båda">Neutral / Båda fraktioner</option>
+      </select>
       <select id="dungeonFilter" class="select-input">
-        <option value="all">Alla Dungeons (28 st)</option>
+        <option value="all">Alla Nivåer (28 st)</option>
         <option value="forever">Endast Nya i WoW: Forever (9 st)</option>
         <option value="10-29">Nivå 13–29</option>
         <option value="30-45">Nivå 30–45</option>
@@ -331,17 +366,39 @@
     <div class="grid-cards" id="dungeonsGrid"></div>
   </section>
 
+  <!-- TAB 4: GOLDFARMING -->
   <section id="tab-gold" class="section">
     <div class="note-box">
-      <strong>Ekonomi i WoW: Forever:</strong> Mount på nivå 40 kostar <strong>90g</strong> (med Reputation-rabatt). Med <strong>Camp-systemet</strong> kan du laga mat och vila var som helst, och mat ger <strong>+5 % XP-bonus</strong> i 30 min.
+      <strong>Mål under Leveling:</strong> Spara ihop <strong>90g</strong> (med Honored-rabatt) till ditt första mount på <strong>nivå 40</strong>, och <strong>900g</strong> till Epic Mount på <strong>nivå 60</strong>. Filtrera på din fraktion nedan för att hitta närmaste flygpunkt, vendor och säkraste farming-rutt.
     </div>
-    <h2 style="color: var(--gold-light); margin-bottom: 12px; font-size: 1.15rem;">💰 Bästa Goldfarming-platserna under Leveling</h2>
-    <div class="grid-cards" id="goldSpotsGrid" style="margin-bottom: 24px;"></div>
+    <div class="filter-row">
+      <input type="text" id="goldSearch" class="search-input" placeholder="Sök zon, mob eller material (t.ex. Elemental Earth, Silithid, Hyjal)..." />
+      <select id="goldFactionFilter" class="select-input">
+        <option value="all">Alla Fraktioner (Alliance &amp; Horde)</option>
+        <option value="Alliance">Alliance-vänliga platser</option>
+        <option value="Horde">Horde-vänliga platser</option>
+        <option value="Båda">Neutrala / Båda fraktioner</option>
+      </select>
+      <select id="goldLevelFilter" class="select-input">
+        <option value="all">Alla Nivåer (10–60)</option>
+        <option value="10-29">Nivå 10–29 (Startguld &amp; Väskor)</option>
+        <option value="30-40">Nivå 30–40 (Mount-guld 90g)</option>
+        <option value="41-52">Nivå 41–52 (Mid-high farm)</option>
+        <option value="53-60">Nivå 53–60 (Endgame &amp; Hyjal)</option>
+      </select>
+    </div>
+    <div class="grid-cards" id="goldSpotsGrid"></div>
+  </section>
 
-    <h2 style="color: var(--gold-light); margin-bottom: 12px; font-size: 1.15rem;">⚒️ Tillverkning &amp; Guld per Profession</h2>
+  <!-- TAB 5: PROFESSIONS -->
+  <section id="tab-professions" class="section">
+    <div class="note-box">
+      <strong>Unikt för Professions i WoW: Forever:</strong> Tack vare <strong>Camp-systemet</strong> kan du placera ut ett läger med eldstad var som helst i världen. Lagad mat ger <strong>+5 % XP-bonus i 30 min</strong> utöver Well Fed-stats, vilket gör Cooking + Fishing till en stabil inkomstkälla på Auction House från nivå 10 till 60.
+    </div>
     <div class="grid-cards" id="professionsGrid"></div>
   </section>
 
+  <!-- TAB 6: TIPS -->
   <section id="tab-tips" class="section">
     <div class="grid-cards" id="tipsGrid"></div>
   </section>
@@ -379,12 +436,15 @@ const DATA = {
       specs: [
         {
           name: "Affliction (Drain Tanking — Bäst 1–60)",
-          summary: "Noll downtime. Dra flera mobs med DoTs, tanka med Demon Armor + Drain Life och använd Life Tap + Cannibalize.",
+          summary: "Noll downtime. Dra 2–3 mobs samtidigt med DoTs, tanka själv med Demon Armor + Drain Life och växla HP mot Mana med Life Tap.",
+          rotation: "Corruption → Bane of Agony → Immolate (om du har mana) → Drain Life tills målet dör → Drain Soul sista 20 % för Shard + mana-regen.",
+          stats: "Shadow Spell Power > Stamina > Intellect > Spirit. Håll alltid din Wand uppdaterad fram till nivå 35.",
+          pet: "Voidwalker (10–29) → Succubus (30–60 för högre DPS och Dark Pact/mana-batteri).",
           steps: [
-            { lvl: "10–14", talent: "Improved Corruption (5/5)", tree: "Affliction", desc: "Gör Corruption till instant cast – fundamentalt för att kunna kasta i rörelse." },
-            { lvl: "15–18", talent: "Suppression (4/5)", tree: "Affliction", desc: "Minskar risken att dina DoTs och Drain Life blir resistade." },
+            { lvl: "10–14", talent: "Improved Corruption (5/5)", tree: "Affliction", desc: "Gör Corruption till instant cast – fundamentalt för att kunna kasta i rörelse och pulla flera mobs." },
+            { lvl: "15–18", talent: "Suppression (4/5)", tree: "Affliction", desc: "Minskar risken att dina DoTs och Drain Life blir resistade mot mobs på högre nivå." },
             { lvl: "19–20", talent: "Improved Life Tap (2/2)", tree: "Affliction", desc: "Ger +20 % mer mana varje gång du växlar HP till Mana." },
-            { lvl: "21–22", talent: "Improved Bane of Agony (2/2)", tree: "Affliction", desc: "Ökar skadan på din viktigaste Curse/Bane." },
+            { lvl: "21–22", talent: "Improved Bane of Agony (2/2)", tree: "Affliction", desc: "Ökar skadan på din viktigaste Bane/Curse." },
             { lvl: "23–25", talent: "Improved Drains (3/3)", tree: "Affliction", desc: "Ökar både skada och healing från Drain Life samt mana från Drain Soul." },
             { lvl: "26–28", talent: "Fel Concentration (3/3)", tree: "Affliction", desc: "Gör att fiendens slag inte avbryter din Drain Life när du tankar själv." },
             { lvl: "29–30", talent: "Grim Reach (2/2)", tree: "Affliction", desc: "+20 % räckvidd på alla Affliction-spells för enklare pulls." },
@@ -400,6 +460,9 @@ const DATA = {
         {
           name: "Demonology (Säker & PvP-server)",
           summary: "Starkaste pet-builden. Din Voidwalker eller Felguard håller aggro och Soul Link gör dig nästan odödlig i PvP.",
+          rotation: "Skicka in pet → Corruption → Bane of Agony → Immolate → Wand eller Drain Life.",
+          stats: "Stamina > Intellect > Spell Power. Ju mer Stamina/Intellect du har, desto starkare blir petet via Demonic Knowledge.",
+          pet: "Voidwalker (10–39) → Felguard (40–60).",
           steps: [
             { lvl: "10–14", talent: "Demonic Embrace (5/5)", tree: "Demonology", desc: "+15 % Stamina för både dig och ditt pet." },
             { lvl: "15–17", talent: "Improved Voidwalker (3/3)", tree: "Demonology", desc: "Gör Torment och Sacrifice mycket starkare." },
@@ -417,6 +480,9 @@ const DATA = {
         {
           name: "Destruction (Hög Burst & Dungeons)",
           summary: "Högst direkt skada med Shadow Bolt, Immolate och Conflagrate, men kräver mer vatten mellan strider.",
+          rotation: "Immolate → Shadow Bolt → Conflagrate → Shadowburn finisher.",
+          stats: "Spell Crit > Spell Power > Intellect > Stamina.",
+          pet: "Imp (Phase Shift + Fire Shield + Blood Pact) eller Succubus.",
           steps: [
             { lvl: "10–14", talent: "Improved Shadow Bolt (5/5)", tree: "Destruction", desc: "Crits ökar Shadow-skadan på målet med 20 %." },
             { lvl: "15–19", talent: "Bane (5/5)", tree: "Destruction", desc: "Minskar cast-tiden på Shadow Bolt och Immolate med 0.5 sek." },
@@ -443,6 +509,9 @@ const DATA = {
         {
           name: "Arms (2H Cleave — Bäst Solo)",
           summary: "Starkast med långsamma tvåhandsvapen. Sweeping Strikes på nivå 30 låter dig döda två fiender samtidigt.",
+          rotation: "Charge → Rend (under lv 30) → Sweeping Strikes (vid 2 mobs) → Mortal Strike → Overpower vid dodge → Execute under 20 %.",
+          stats: "Långsam 2H-vapen DPS > Strength > Agility (Crit/Armor) > Stamina > Spirit (för HP-regen mellan pulls).",
+          pet: "Tips: Slåss helst mot mobs 1–2 nivåer UNDER dig (gröna) för färre missar/parries och massiv Rage.",
           steps: [
             { lvl: "10–12", talent: "Improved Rend (3/3)", tree: "Arms", desc: "Stark och billig blödning på låga nivåer." },
             { lvl: "13–14", talent: "Deflection (2/5)", tree: "Arms", desc: "Parry ger dig snabbare nästa vapensving (Parry-haste)." },
@@ -462,6 +531,9 @@ const DATA = {
         {
           name: "Fury (Snabb 2H / Dual-Wield från 40+)",
           summary: "Hög attackhastighet via Flurry och självhelande genom Bloodthirst på nivå 40.",
+          rotation: "Charge → Battle Shout → Bloodthirst → Whirlwind (36+) → Execute.",
+          stats: "Hit Rating (mycket viktigt för dual-wield!) > Crit > Strength > Stamina.",
+          pet: "Tips: Spela med 2H till nivå 40–45 innan du går över till Dual-Wield (när du har +Hit på gear).",
           steps: [
             { lvl: "10–14", talent: "Cruelty (5/5)", tree: "Fury", desc: "+5 % Crit." },
             { lvl: "15–19", talent: "Unbridled Wrath (5/5)", tree: "Fury", desc: "Extra Rage på vanliga slag." },
@@ -477,6 +549,9 @@ const DATA = {
         {
           name: "Protection (Dungeon Tank)",
           summary: "Byggd för att tanka alla dungeons från nivå 15 till 60 med hög överlevnad och threat.",
+          rotation: "Charge → Thunder Clap → Defensive Stance → Shield Block → Revenge → Sunder Armor / Shield Slam.",
+          stats: "Stamina > Armor > Defense/Block/Parry > Strength.",
+          pet: "Tips: Du kan enkelt tanka alla dungeons 15–50 i Arms-specc genom att bara byta till 1H + sköld och Defensive Stance.",
           steps: [
             { lvl: "10–14", talent: "Shield Specialization (5/5)", tree: "Protection", desc: "Mer Block och Rage vid block." },
             { lvl: "15–19", talent: "Toughness (5/5)", tree: "Protection", desc: "+10 % Armor från utrustning." },
@@ -500,6 +575,9 @@ const DATA = {
         {
           name: "Retribution (2H Solo — Rekommenderad)",
           summary: "Stark med långsamma 2H-vapen, hög rörelsehastighet (+15 %) och bra mana-återhämtning.",
+          rotation: "Seal of Command → Judgement på cooldown → Crusader Strike → Auto-attack (undvik att kasta spells som avbryter 5-sekundersregeln för mana).",
+          stats: "Långsamt 2H-vapen (3.5+ speed) > Strength > Crit > Stamina > Spirit.",
+          pet: "Blessing: Blessing of Might (solo DPS) eller Blessing of Wisdom (om du använder Consecration).",
           steps: [
             { lvl: "10–14", talent: "Benediction (5/5)", tree: "Retribution", desc: "Minskar manakostnaden på Seals och Judgements." },
             { lvl: "15–16", talent: "Improved Judgement (2/2)", tree: "Retribution", desc: "Kortare cooldown på Judgement." },
@@ -518,6 +596,9 @@ const DATA = {
         {
           name: "Protection (AoE-grinding & Tank)",
           summary: "Dra 4–8 närstridsmobs samtidigt med Consecration, Retribution Aura, Blessing of Sanctuary och Holy Shield.",
+          rotation: "Seal of Wisdom/Light → Consecration → Holy Shield → Retribution Aura → blocka & reflektera skada.",
+          stats: "Stamina > Intellect > Block Value/Armor > Spell Power (ökar Consecration & Holy Shield!).",
+          pet: "Tips: Använd sköld med Thorium Shield Spike för massiv extra AoE-skada!",
           steps: [
             { lvl: "10–14", talent: "Redoubt (5/5)", tree: "Protection", desc: "Ökar block-chans kraftigt när du blir slagen." },
             { lvl: "15–17", talent: "Precision (3/3)", tree: "Protection", desc: "+3 % Hit." },
@@ -533,6 +614,9 @@ const DATA = {
         {
           name: "Holy / Shockadin (Healer & Solo Hybrid)",
           summary: "Perfekt om du vill heala alla dungeons men ändå ha bra solo-skada med Seal of Command och Holy Shock.",
+          rotation: "Dungeons: Flash of Light / Holy Light (downrankat) + Divine Favor. Solo: Seal of Command + Judgement + Holy Shock.",
+          stats: "Intellect > Spell Crit > Healing/Spell Power > MP5.",
+          pet: "Tips: Ha alltid ett set med Intellect/Healing-tyg eller läder i ryggsäcken för dungeons!",
           steps: [
             { lvl: "10–14", talent: "Benediction (5/5)", tree: "Retribution", desc: "Sparar mana på Seals." },
             { lvl: "15–19", talent: "Improved Judgement (2/2) + Sanctified Judgement (3/3)", tree: "Retribution", desc: "Mana-återhämtning vid Judgement." },
@@ -557,6 +641,9 @@ const DATA = {
         {
           name: "Beast Mastery (Snabbast i spelet 1–60)",
           summary: "Ditt pet blir en stridsvagn som håller aggro och gör enorm skada medan du sparar mana.",
+          rotation: "Hunter's Mark → Skicka Pet → Serpent Sting → Arcane Shot (bara om du har full mana) → Auto Shot till döds.",
+          stats: "Ranged Weapon DPS > Agility > Stamina > Intellect.",
+          pet: "Bästa Pets: Boar (Charge + hög armor), Owl/Carrion Bird (Screech = AoE-threat!), Cat (högst DPS).",
           steps: [
             { lvl: "10–14", talent: "Endurance Training (5/5)", tree: "Beast Mastery", desc: "+15 % HP till ditt pet (och +5 % till dig)." },
             { lvl: "15–19", talent: "Thick Hide (3/3) + Improved Aspect of the Hawk (2/5)", tree: "Beast Mastery", desc: "Mer Armor till pet och snabbare attack speed." },
@@ -577,6 +664,9 @@ const DATA = {
         {
           name: "Marksmanship (Hög Ranged DPS & Grupp)",
           summary: "Fokus på din egen båge/bössa med Aimed Shot, Multi-Shot och Trueshot Aura.",
+          rotation: "Aimed Shot → Serpent Sting → Multi-Shot → Auto Shot.",
+          stats: "Agility > Hit > Crit > Intellect.",
+          pet: "Gorilla eller Owl/Bat för att hålla aggro från dina hårda Aimed Shots.",
           steps: [
             { lvl: "10–14", talent: "Efficiency (5/5)", tree: "Marksmanship", desc: "Billigare shots." },
             { lvl: "15–19", talent: "Lethal Shots (5/5)", tree: "Marksmanship", desc: "+5 % Crit." },
@@ -592,6 +682,9 @@ const DATA = {
         {
           name: "Survival (Kontroll, Fällor & Melee-weave)",
           summary: "Stark för PvP-servrar och solo-elites med Deterrence, Counterattack och Wyvern Sting.",
+          rotation: "Freezing Trap → Aimed Shot → Serpent Sting → Wing Clip + Raptor Strike om målet når fram.",
+          stats: "Agility > Stamina > Crit.",
+          pet: "Boar eller Spider för extra roots/charge i PvP.",
           steps: [
             { lvl: "10–14", talent: "Monster Slaying (3/3) + Humanoid Slaying (2/3)", tree: "Survival", desc: "Extra skada mot de vanligaste fienderna." },
             { lvl: "15–19", talent: "Savage Strikes (2/2) + Deflection (3/3)", tree: "Survival", desc: "+20 % crit på Raptor Strike/Mongoose Bite." },
@@ -616,6 +709,9 @@ const DATA = {
         {
           name: "Combat (Swords/Maces — Bäst Solo)",
           summary: "Hög konstant skada, Riposte som avväpnar fiender och Blade Flurry för att ta två mobs samtidigt.",
+          rotation: "Cheap Shot / Garrote → Sinister Strike → Slice and Dice (1–2 CP) → Sinister Strike till 4–5 CP → Eviscerate. Använd Riposte direkt vid parry!",
+          stats: "Långsamt Main-Hand (2.5+ speed) + Snabbt Off-Hand (1.4–1.8 speed) > Agility > Strength > Hit > Stamina.",
+          pet: "Gifter: Instant Poison på båda vapnen (eller Crippling på off-hand mot humanoids som springer iväg).",
           steps: [
             { lvl: "10–11", talent: "Remorseless Attacks (2/2)", tree: "Assassination", desc: "+40 % crit på nästa Sinister Strike efter varje kill." },
             { lvl: "12–13", talent: "Efficient Strikes (2/2)", tree: "Combat", desc: "Minskar Energy-kostnaden på Sinister Strike." },
@@ -636,6 +732,9 @@ const DATA = {
         {
           name: "Subtlety (PvP-servrar & Hemorrhage)",
           summary: "Bäst överlevnad på PvP-servrar med stark Stealth, Ambush och Preparation.",
+          rotation: "Stealth → Ambush / Cheap Shot → Hemorrhage → Gouge/Kidney Shot → Eviscerate.",
+          stats: "Agility > Stamina > Crit.",
+          pet: "Vapen: Dagger i Main-Hand för Ambush/Backstab eller långsamt svärd/mace för Hemorrhage.",
           steps: [
             { lvl: "10–14", talent: "Opportunity (5/5)", tree: "Subtlety", desc: "+20 % skada bakifrån med Ambush/Backstab." },
             { lvl: "15–19", talent: "Camouflage (5/5)", tree: "Subtlety", desc: "Snabbare rörelse i Stealth." },
@@ -651,6 +750,9 @@ const DATA = {
         {
           name: "Assassination (Daggers & Poisons)",
           summary: "Fokus på gifter, hög crit och Cold Blood Eviscerate.",
+          rotation: "Garrote/Ambush → Gouge + Backstab → Slice and Dice → Cold Blood + Eviscerate.",
+          stats: "Agility > Crit > Hit.",
+          pet: "Vapen: Långsam Dagger (1.8+ speed) i Main-Hand + Instant Poison.",
           steps: [
             { lvl: "10–14", talent: "Malice (5/5)", tree: "Assassination", desc: "+5 % Crit." },
             { lvl: "15–17", talent: "Coup de Grace (3/3)", tree: "Assassination", desc: "+15 % Eviscerate-skada." },
@@ -675,6 +777,9 @@ const DATA = {
         {
           name: "Shadow (Bäst Solo 1–60)",
           summary: "Använd Mind Blast + SW: Pain och avsluta med Wand för att trigga Spirit Tap efter varje fiende.",
+          rotation: "Power Word: Shield → Mind Blast → Shadow Word: Pain → Mind Flay (22+) → Wand de sista 40–50 % så Spirit Tap aktiveras!",
+          stats: "Wand DPS (till lv 40) > Shadow Spell Power > Spirit > Intellect > Stamina.",
+          pet: "Tips: Köp Lesser Magic Wand (lv 5) och Greater Magic Wand (lv 13) från Enchanting/AH – de gör mer skada än dina spells!",
           steps: [
             { lvl: "10–11", talent: "Wand Specialization (2/2)", tree: "Discipline", desc: "+25 % skada med Wands – din viktigaste skada till nivå 40!" },
             { lvl: "12–16", talent: "Spirit Tap (5/5)", tree: "Shadow", desc: "+100 % Spirit och manaregen i strid i 15 sek efter varje kill." },
@@ -694,6 +799,9 @@ const DATA = {
         {
           name: "Discipline / Smite (1–39 Hybrid & Dungeon Heal)",
           summary: "Stark 1–39 med Holy Fire/Smite/Wand samtidigt som du enkelt healar alla dungeons.",
+          rotation: "Holy Fire → Mind Blast → SW: Pain → Smite/Penance → Wand.",
+          stats: "Spirit > Intellect > Spell Power.",
+          pet: "Tips: Många väljer Disc/Smite till nivå 39 och byter (respec) till Shadowform på nivå 40.",
           steps: [
             { lvl: "10–11", talent: "Wand Specialization (2/2)", tree: "Discipline", desc: "+25 % Wand-skada." },
             { lvl: "12–16", talent: "Spirit Tap (5/5)", tree: "Shadow", desc: "Dubbel Spirit efter varje kill." },
@@ -709,6 +817,9 @@ const DATA = {
         {
           name: "Holy (Ren Dungeon Leveling)",
           summary: "Maximal healing-output för dig som levlar i grupp genom dungeons.",
+          rotation: "Renew på tank → Heal / Greater Heal (pre-cast och avbryt om tanken är full HP) → Flash Heal i nödlägen.",
+          stats: "Spirit > Healing Power > Intellect.",
+          pet: "Tips: Försök ta killing blow på låg-HP mobs i dungeons med SW: Death/Wand för att trigga Spirit Tap!",
           steps: [
             { lvl: "10–11", talent: "Wand Specialization (2/2)", tree: "Discipline", desc: "Wand-skada när du inte healar." },
             { lvl: "12–16", talent: "Spirit Tap (5/5)", tree: "Shadow", desc: "Manaregen när du tar killing blow." },
@@ -733,6 +844,9 @@ const DATA = {
         {
           name: "Enhancement (Bäst Solo 1–60)",
           summary: "Stark närstrid med Windfury/Flametongue, instant Ghost Wolf på nivå 20 och oändlig mana via Shamanistic Rage på 40.",
+          rotation: "Lightning Shield → Flame Shock → Stormstrike (30+) → Searing Totem → Auto-attack (låt mana regenerera via 5-sekundersregeln).",
+          stats: "Långsamt 2H-vapen (eller Dual-Wield på 40+) > Strength > Agility > Intellect > Stamina.",
+          pet: "Weapon Imbue: Rockbiter (1–29) → Windfury Weapon (30+ för enorma crits).",
           steps: [
             { lvl: "10–14", talent: "Thundering Strikes (5/5)", tree: "Enhancement", desc: "+5 % Crit." },
             { lvl: "15–17", talent: "Ancestral Knowledge (3/5)", tree: "Enhancement", desc: "Mer max Mana." },
@@ -750,6 +864,9 @@ const DATA = {
         {
           name: "Elemental (Caster Burst från nivå 35+)",
           summary: "Snabba Lightning Bolts med -0.5 sek cast-tid och garanterade crits via Elemental Mastery.",
+          rotation: "Lightning Bolt x2–3 → Flame Shock → Chain Lightning + Earth Shock när fienden kommer nära.",
+          stats: "Nature/Spell Power > Spell Crit > Intellect > Stamina.",
+          pet: "Tips: Spela Enhancement till nivå 35–40 och respeca till Elemental när du får Lightning Mastery (2.0s Lightning Bolt)!",
           steps: [
             { lvl: "10–14", talent: "Convection (5/5)", tree: "Elemental", desc: "-10 % manakostnad på Lightning och Shocks." },
             { lvl: "15–17", talent: "Elemental Alacrity (3/3)", tree: "Elemental", desc: "Snabbare casting." },
@@ -767,6 +884,9 @@ const DATA = {
         {
           name: "Restoration (Dungeon Healer)",
           summary: "Eftertraktad healer i alla dungeons med Chain Heal, Mana Tide Totem och Earth Shield.",
+          rotation: "Earth Shield på tank → Healing Wave (låg rank för effektivitet) → Chain Heal vid gruppskada.",
+          stats: "Intellect > Healing Power > MP5 > Spirit.",
+          pet: "Totems: Mana Spring Totem + Strength of Earth / Windfury Totem för gruppen.",
           steps: [
             { lvl: "10–14", talent: "Tidal Focus (5/5)", tree: "Restoration", desc: "-5 % manakostnad på healing." },
             { lvl: "15–19", talent: "Improved Healing Wave (5/5)", tree: "Restoration", desc: "-0.5 sek cast-tid på Healing Wave." },
@@ -792,6 +912,9 @@ const DATA = {
         {
           name: "Frost (Bäst Solo & AoE-grinding)",
           summary: "Säkrast för både single-target (Shatter-combos) och AoE-farm med Improved Blizzard.",
+          rotation: "Single: Frostbolt x3 → Frost Nova → gå back → Frostbolt + Cone of Cold (Shatter-crit). AoE: Samla 5–8 melee-mobs → Frost Nova → Blink bort → Blizzard x2.",
+          stats: "Intellect > Stamina (viktigt för AoE!) > Frost Spell Power > Crit.",
+          pet: "Tips: Gör alltid nytt vatten (Conjure Water) och använd Mana Gems i strid.",
           steps: [
             { lvl: "10–14", talent: "Improved Frostbolt (5/5)", tree: "Frost", desc: "-0.5 sek cast-tid på din huvudspell." },
             { lvl: "15–17", talent: "Elemental Precision (3/3)", tree: "Frost", desc: "+3 % Hit – minskar resist på Blizzard och Frost Nova." },
@@ -810,6 +933,9 @@ const DATA = {
         {
           name: "Arcane (Hög Single-Target Burst)",
           summary: "Stark med Arcane Blast / Arcane Missiles och hög manaregen.",
+          rotation: "Arcane Blast / Arcane Missiles → Presence of Mind + Pyroblast/Arcane Blast → Fire Blast finisher.",
+          stats: "Intellect > Spell Power > Spell Crit.",
+          pet: "Tips: Använd Mage Armor för extra manaregen i strid.",
           steps: [
             { lvl: "10–14", talent: "Arcane Focus (5/5)", tree: "Arcane", desc: "+10 % Hit på Arcane-spells." },
             { lvl: "15–19", talent: "Arcane Concentration (5/5)", tree: "Arcane", desc: "10 % chans till gratis spell vid varje träff." },
@@ -824,6 +950,9 @@ const DATA = {
         {
           name: "Fire (Hög Crit & Ignite)",
           summary: "Enorm burst med Fireball, Pyroblast och Ignite, men saknar Frosts defensiva kontroll.",
+          rotation: "Pyroblast (max range) → Fireball x2 → Scorch → Fire Blast.",
+          stats: "Spell Crit > Fire Spell Power > Intellect.",
+          pet: "Tips: Master of Elements ger tillbaka 30 % mana varje gång du crittar.",
           steps: [
             { lvl: "10–14", talent: "Improved Fireball (5/5)", tree: "Fire", desc: "-0.5 sek cast-tid på Fireball." },
             { lvl: "15–19", talent: "Ignite (5/5)", tree: "Fire", desc: "Dina crits bränner målet för ytterligare 40 % skada." },
@@ -848,6 +977,9 @@ const DATA = {
         {
           name: "Feral Combat (Cat/Bear — Bäst Solo 1–60)",
           summary: "Noll downtime: döda i Cat Form, heala dig själv mellan pulls och regenerera Energy medan du springer.",
+          rotation: "Faerie Fire (Feral) pull → Ravage/Shred (bakifrån) → Claw/Rake till 5 CP → Ferocious Bite (32+) → Rejuvenation efter strid och tillbaka i Cat.",
+          stats: "Agility > Strength > Stamina > Intellect (vapen-DPS påverkar inte Cat/Bear, välj vapen med mest Strength/Agility/Stamina!).",
+          pet: "Tips: Du kan tanka alla dungeons 15–60 i Bear Form med exakt denna specc!",
           steps: [
             { lvl: "10–14", talent: "Ferocity (5/5)", tree: "Feral Combat", desc: "Minskar Rage/Energy-kostnad på Maul, Swipe, Claw och Rake." },
             { lvl: "15–19", talent: "Feral Instinct (3/3) + Thick Hide (2/3)", tree: "Feral Combat", desc: "Bättre Stealth och mer Armor i Bear Form." },
@@ -868,6 +1000,9 @@ const DATA = {
         {
           name: "Balance (Moonkin / Caster)",
           summary: "Stark caster med Wrath, Starfire, Insect Swarm och Moonkin Form på nivå 40.",
+          rotation: "Starfire (max range) → Moonfire → Insect Swarm → Wrath spam (Entangling Roots om målet kommer nära).",
+          stats: "Intellect > Nature/Arcane Spell Power > Spell Crit > Spirit.",
+          pet: "Tips: Moonkin Form ger +360 % Armor så du tål stryk utan att ta spell pushback.",
           steps: [
             { lvl: "10–14", talent: "Starlight Wrath (5/5)", tree: "Balance", desc: "-0.5 sek cast-tid på Wrath och Starfire." },
             { lvl: "15–17", talent: "Moonglow (3/3)", tree: "Balance", desc: "Minskar manakostnaden på dina spells." },
@@ -884,6 +1019,9 @@ const DATA = {
         {
           name: "Restoration (Dungeon Healer)",
           summary: "Smidig grupp-healer med HoTs (Rejuvenation/Regrowth), Swiftmend och Tree of Life.",
+          rotation: "Rejuvenation på tank → Regrowth vid medium skada → Healing Touch (rank 4/5 för mana-effektivitet).",
+          stats: "Spirit > Healing Power > Intellect.",
+          pet: "Tips: Innervate på nivå 40 låter dig kasta gratis heals i 20 sekunder.",
           steps: [
             { lvl: "10–14", talent: "Furor (5/5)", tree: "Restoration", desc: "Låter dig även skifta till Bear/Cat med Energy/Rage vid solo." },
             { lvl: "15–19", talent: "Naturalist (5/5)", tree: "Restoration", desc: "-0.5 sek cast-tid på Healing Touch." },
@@ -1012,65 +1150,155 @@ const DATA = {
   ],
 
   dungeons: [
-    { name: "Ragefire Chasm", lvl: "13–18", zone: "Orgrimmar", isNew: false, desc: "Hordes första instans. Hämta 4–5 quests i Orgrimmar och Thunder Bluff för enkel XP." },
-    { name: "Hall of Thanes", lvl: "14–21", zone: "Dun Morogh", isNew: true, desc: "NY I FOREVER: Dvärgarnas uråldriga hallar i Dun Morogh. Fylld med bra blå vapen och rustningar för nivå 15–20." },
-    { name: "The Deadmines", lvl: "17–24", zone: "Westfall", isNew: false, desc: "Klassisk Alliance-dungeon med VanCleef. Många quests som ger superbra vapen (Cruel Barb / Staff of Westfall)." },
-    { name: "Wailing Caverns", lvl: "17–24", zone: "The Barrens", isNew: false, desc: "Hämta alla quests i Ratchet och grottan ovanför ingången. Belöningen Crescent Staff räcker till nivå 30." },
-    { name: "Shadowfang Keep", lvl: "22–30", zone: "Silverpine Forest", isNew: false, desc: "Fantastisk loot för casters och rogues/warriors (Meteor Shard, Robes of Arugal)." },
-    { name: "Blackfathom Deeps", lvl: "24–32", zone: "Ashenvale", isNew: false, desc: "Bra XP och starka questbelöningar som Gravestone Scepter (wand) och Outlaw Sabre." },
-    { name: "Ruins of Lordaeron", lvl: "24–32", zone: "Tirisfal Glades", isNew: true, desc: "NY I FOREVER: Utforska de fallna ruinerna ovanför Undercity. Starka Shadow- och Undead-teman." },
-    { name: "The Stockade", lvl: "24–32", zone: "Stormwind City", isNew: false, desc: "Snabbast möjliga dungeon för Alliance – 6 quests ger över en hel level på 25 minuter." },
-    { name: "Excavation Site: Wetlands", lvl: "27–35", zone: "Wetlands", isNew: true, desc: "NY I FOREVER: Utgrävningsplats i Wetlands med flera nya quests och blå mail/leather/caster-drops." },
-    { name: "Gnomeregan", lvl: "29–38", zone: "Dun Morogh", isNew: false, desc: "Hämta quests i Ironforge och Booty Bay. Triprunner Dungarees är bästa byxorna långt upp i 40+." },
-    { name: "Razorfen Kraul", lvl: "29–38", zone: "The Barrens", isNew: false, desc: "Kör för eskort-questen och Corpsemaker (enormt 2H-vapen för Warrior/Paladin/Shaman)." },
-    { name: "City of Dalaran", lvl: "32–40", zone: "Alterac Mountains", isNew: true, desc: "NY I FOREVER: Kliv in bakom den magiska kupolen i Alterac. Perfekt för casters och hybrids i 30-nivån." },
-    { name: "Scarlet Monastery (Alla 4 vingar)", lvl: "30–44", zone: "Tirisfal Glades", isNew: false, desc: "GY, Library, Armory och Cathedral. Sword of Serenity / Bonebiter och Ravager är oslagbara." },
-    { name: "The Drowned City", lvl: "35–44", zone: "Stranglethorn Vale / Kusten", isNew: true, desc: "NY I FOREVER: Sjunkna ruiner med Naga och havsmonster. Utmärkt mellanlandning innan Uldaman." },
-    { name: "Razorfen Downs", lvl: "37–46", zone: "The Barrens", isNew: false, desc: "Hämta quests utanför och i Undercity/Darnassus. Vanquisher's Sword är ett måste för dual-wield." },
-    { name: "Krol'dok Stronghold", lvl: "40–48", zone: "Badlands / Searing Gorge", isNew: true, desc: "NY I FOREVER: Ny fästning i 40-spannet som fyller glappet runt mount-nivån." },
-    { name: "Uldaman", lvl: "41–51", zone: "Badlands", isNew: false, desc: "Många quests med hög XP och fina blue-drops från Archaedas." },
-    { name: "Zul'Farrak", lvl: "44–54", zone: "Tanaris", isNew: false, desc: "En av spelets bästa leveling-dungeons! 6–7 quests i Gadgetzan och Hinterlands som kan göras i ett enda svep." },
-    { name: "Maraudon", lvl: "46–55", zone: "Desolace", isNew: false, desc: "Kör Princess-run med alla quests för Thrash Blade (1H-svärd som räcker till nivå 60)." },
-    { name: "Alcaz Prison", lvl: "48–56", zone: "Dustwallow Marsh", isNew: true, desc: "NY I FOREVER: Fängelseön utanför Dustwallow med tunga bossar och stark Pre-BiS-utrustning." },
-    { name: "The Temple of Atal'Hakkar", lvl: "50–56", zone: "Swamp of Sorrows", isNew: false, desc: "Sunken Temple – hämta klass-quests på nivå 50 för unika klassbelöningar!" },
-    { name: "Blackrock Depths (BRD)", lvl: "52–60", zone: "Blackrock Mountain", isNew: false, desc: "Enorm dungeon med dussintals quests, Onyxia-attunement och Pre-BiS gear." },
-    { name: "Blackmaw Hold", lvl: "54–60", zone: "Azshara / Winterspring", isNew: true, desc: "NY I FOREVER: Höglevel-fästning med Pre-BiS loot och bra reputation/guld." },
-    { name: "Lower & Upper Blackrock Spire", lvl: "55–60", zone: "Blackrock Mountain", isNew: false, desc: "Krävs för Onyxia-nyckel och innehåller några av spelets bästa blå vapen." },
-    { name: "Dire Maul (East, West, North)", lvl: "55–60", zone: "Feralas", isNew: false, desc: "Klassböcker, Tribut-buffar och massor av XP på 56–60." },
-    { name: "Scholomance & Stratholme", lvl: "56–60", zone: "Western/Eastern Plaguelands", isNew: false, desc: "Slutspurten till 60! Argent Dawn reputation, Dungeon Set och Pre-BiS." },
-    { name: "Shaper's Terrace", lvl: "58–60", zone: "Un'Goro / Hyjal-gränsen", isNew: true, desc: "NY I FOREVER: Ny 60-dungeon med Titan-tema och stark endgame-utrustning." }
+    { name: "Ragefire Chasm", lvl: "13–18", zone: "Orgrimmar", faction: "Horde", isNew: false, quests: "Orgrimmar (Cleft of Shadow) & Thunder Bluff (Elder Rise)", loot: "Subterranean Cape, Choker of the High Shaman", desc: "Hordes första instans. 5 enkla quests ger nästan en hel level och bra startutrustning." },
+    { name: "Hall of Thanes", lvl: "14–21", zone: "Dun Morogh", faction: "Alliance", isNew: true, quests: "Kharanos & Ironforge", loot: "Blå 2H-yxor, sköldar och dvärgsmidd mail/leather", desc: "NY I FOREVER: Dvärgarnas uråldriga hallar i Dun Morogh. Perfekt för Alliance innan Deadmines." },
+    { name: "The Deadmines", lvl: "17–24", zone: "Westfall", faction: "Alliance", isNew: false, quests: "Sentinel Hill, Stormwind (SI:7 & Dwarven District)", loot: "Cruel Barb, Smite's Mighty Hammer, Staff of Westfall", desc: "Klassisk Alliance-dungeon med VanCleef. Quest-belöningarna (Tunic of Westfall / Staff) räcker till lv 30." },
+    { name: "Wailing Caverns", lvl: "17–24", zone: "The Barrens", faction: "Horde", isNew: false, quests: "Ratchet, Thunder Bluff & grottan ovanför WC", loot: "Crescent Staff (quest), Wingblade (quest), Venomstrike", desc: "Enormt värde för Horde. Crescent Staff och Wingblade är bästa vapnen i spelet på nivå 20." },
+    { name: "Shadowfang Keep", lvl: "22–30", zone: "Silverpine Forest", faction: "Horde", isNew: false, quests: "The Sepulcher & Undercity (Apothecarium)", loot: "Meteor Shard, Robes of Arugal, Belt of Arugal", desc: "Fantastisk loot för casters och rogues/warriors. Även bra för Alliance-grupper som tar sig dit." },
+    { name: "Blackfathom Deeps", lvl: "24–32", zone: "Ashenvale", faction: "Båda", isNew: false, quests: "Astranaar/Darnassus (Ally) • Zoram'gar Outpost (Horde)", loot: "Gravestone Scepter (bästa wand till lv 35!), Outlaw Sabre", desc: "Missa inte quest-kedjan som ger Gravestone Scepter (29.0 DPS wand) – ovärderlig för Priest/Mage/Warlock." },
+    { name: "Ruins of Lordaeron", lvl: "24–32", zone: "Tirisfal Glades", faction: "Horde", isNew: true, quests: "Brill & Undercity", loot: "Shadow- och Undead-inspirerad blå rustning & stav", desc: "NY I FOREVER: Utforska de fallna ruinerna ovanför Undercity med flera nya quests." },
+    { name: "The Stockade", lvl: "24–32", zone: "Stormwind City", faction: "Alliance", isNew: false, quests: "Stormwind, Redridge (Lakeshire) & Duskwood (Darkshire)", loot: "Massor av XP + blå ringar/skor från quests", desc: "Snabbast möjliga XP för Alliance – samla alla 6 quests från Stormwind, Lakeshire och Darkshire för en hel level på 25 min." },
+    { name: "Excavation Site: Wetlands", lvl: "27–35", zone: "Wetlands", faction: "Alliance", isNew: true, quests: "Menethil Harbor & Dun Modr", loot: "Blå vapen och utrustning för alla armor-typer", desc: "NY I FOREVER: Utgrävningsplats i Wetlands som fyller glappet mellan Stockade och Gnomeregan/SM." },
+    { name: "Gnomeregan", lvl: "29–38", zone: "Dun Morogh", faction: "Alliance", isNew: false, quests: "Ironforge (Tinkertown) & Booty Bay (Horde har teleporter!)", loot: "Triprunner Dungarees (quest), Hydrocane, Electromagnetic Gigaflux Reactivator", desc: "Triprunner Dungarees (+18 Agi byxor!) är bästa byxorna långt upp i nivå 45+." },
+    { name: "Razorfen Kraul", lvl: "29–38", zone: "The Barrens", faction: "Båda", isNew: false, quests: "Camp Taurajo, Orgrimmar, Thunder Bluff & utanför RFK", loot: "Corpsemaker (2H-yxa), Tusken Helm, Heart of Agamaggan", desc: "Kör för eskort-questen och Corpsemaker (enormt 2H-vapen för Warrior/Paladin/Shaman)." },
+    { name: "City of Dalaran", lvl: "32–40", zone: "Alterac Mountains", faction: "Båda", isNew: true, quests: "Southshore (Ally) • Tarren Mill (Horde)", loot: "Arcane- och caster-loot samt hybrid-gear", desc: "NY I FOREVER: Kliv in bakom den magiska kupolen i Alterac Mountains. Superbra XP och loot i 30-nivån." },
+    { name: "Scarlet Monastery (Alla 4 vingar)", lvl: "30–44", zone: "Tirisfal Glades", faction: "Båda", isNew: false, quests: "Southshore/Desolace (Ally) • Undercity/Thunder Bluff (Horde)", loot: "Sword of Serenity / Bonebiter, Ravager, Hypnotic Blade, Whitemane's Chapeau", desc: "Spelets bästa melee-hub: GY, Library, Armory och Cathedral ger vapen som räcker till nivå 45+." },
+    { name: "The Drowned City", lvl: "35–44", zone: "Stranglethorn Vale", faction: "Båda", isNew: true, quests: "Booty Bay & Grom'gol / Rebel Camp", loot: "Naga-inspirerade blå vapen och trinkets", desc: "NY I FOREVER: Sjunkna ruiner i Stranglethorn Vale med Naga och havsmonster." },
+    { name: "Razorfen Downs", lvl: "37–46", zone: "The Barrens", faction: "Båda", isNew: false, quests: "Utanför ingången, Undercity & Darnassus", loot: "Vanquisher's Sword (quest!), Coldrage Dagger, Robes of the Lich", desc: "Quest-belöningen Vanquisher's Sword är ett måste för Combat Rogue och Fury Warrior." },
+    { name: "Krol'dok Stronghold", lvl: "40–48", zone: "Badlands / Searing Gorge", faction: "Båda", isNew: true, quests: "Kargath (Horde) / Loch Modan & Ironforge (Ally)", loot: "Tunga plate/mail-delar och vapen runt lv 40–45", desc: "NY I FOREVER: Ny fästning i 40-spannet som fyller glappet runt mount-nivån." },
+    { name: "Uldaman", lvl: "41–51", zone: "Badlands", faction: "Båda", isNew: false, quests: "Ironforge/Thelsamar (Ally) • Kargath/Undercity (Horde)", loot: "Stoneslayer, Rockpounder, Pendulum of Doom", desc: "Många quests med hög XP och fina blue-drops från Archaedas." },
+    { name: "Zul'Farrak", lvl: "44–54", zone: "Tanaris", faction: "Båda", isNew: false, quests: "Gadgetzan, Hinterlands, Thousand Needles & Orgrimmar/Stormwind", loot: "Carrot on a Stick (+3% mount speed!), Sang'thraze + Jang'thraze, Bad Mojo Mask", desc: "En av spelets absolut bästa leveling-dungeons! 7 quests i ett enda svep + Carrot on a Stick." },
+    { name: "Maraudon", lvl: "46–55", zone: "Desolace", faction: "Båda", isNew: false, quests: "Nijel's Point (Ally), Shadowprey Village (Horde) & utanför ingången", loot: "Thrash Blade (quest!), Blackstone Ring, Princess Theradras' Scepter", desc: "Kör Princess-run med alla quests för Thrash Blade (1H-svärd som är BiS långt in i nivå 60)." },
+    { name: "Alcaz Prison", lvl: "48–56", zone: "Dustwallow Marsh", faction: "Båda", isNew: true, quests: "Theramore (Ally) • Brackenwall Village (Horde)", loot: "Stark Pre-BiS-utrustning inför nivå 60", desc: "NY I FOREVER: Fängelseön utanför Dustwallow med tunga bossar och bra guld/loot." },
+    { name: "The Temple of Atal'Hakkar", lvl: "50–56", zone: "Swamp of Sorrows", faction: "Båda", isNew: false, quests: "Klass-tränare vid nivå 50 + Hinterlands/Tanaris/Stonard", loot: "Klass-specifika Pre-BiS trinkets/vapen (Diamond Flask för Warrior m.fl.!)", desc: "Sunken Temple – hämta alltid ditt klass-quest på nivå 50 innan du går in!" },
+    { name: "Blackrock Depths (BRD)", lvl: "52–60", zone: "Blackrock Mountain", faction: "Båda", isNew: false, quests: "Morgan's Vigil (Ally) • Kargath (Horde)", loot: "Hand of Justice, Ironfoe, Savage Gladiator Chain, Onyxia-attunement", desc: "Enorm dungeon med dussintals quests och flera av spelets bästa Pre-BiS items." },
+    { name: "Blackmaw Hold", lvl: "54–60", zone: "Azshara / Winterspring", faction: "Båda", isNew: true, quests: "Everlook & Talrendis / Valormok", loot: "Pre-BiS rustning, vapen och bra guld per run", desc: "NY I FOREVER: Höglevel-fästning i norra Kalimdor." },
+    { name: "Lower & Upper Blackrock Spire", lvl: "55–60", zone: "Blackrock Mountain", faction: "Båda", isNew: false, quests: "Burning Steppes & Blackrock Mountain", loot: "Dal'Rend's Sacred Charge, Truestrike Shoulders, Reed of the Briarthorn", desc: "Krävs för Onyxia-nyckel och innehåller några av spelets bästa blå vapen." },
+    { name: "Dire Maul (East, West, North)", lvl: "55–60", zone: "Feralas", faction: "Båda", isNew: false, quests: "Feathermoon (Ally) • Camp Mojache (Horde) & inne i DM", loot: "Tarnished Elven Ring, Gordok-buffar, Klassböcker", desc: "Klassböcker, Tribut-buffar och massor av XP på 56–60." },
+    { name: "Scholomance & Stratholme", lvl: "56–60", zone: "Plaguelands", faction: "Båda", isNew: false, quests: "Chillwind Camp (Ally), Bulwark (Horde) & Light's Hope Chapel", loot: "Dungeon Set 0, Argent Dawn reputation, Pre-BiS vapen", desc: "Slutspurten till 60! Ger massor av XP och förbereder dig för raids." },
+    { name: "Shaper's Terrace", lvl: "58–60", zone: "Un'Goro / Hyjal-gränsen", faction: "Båda", isNew: true, quests: "Marshal's Refuge / Hyjal", loot: "Endgame Pre-BiS med Titan-tema", desc: "NY I FOREVER: Ny 60-dungeon med hög svårighetsgrad och stark endgame-utrustning." }
   ],
 
   goldSpots: [
     {
-      title: "Nivå 12–20: Humanoids & Wool/Linen Cloth",
-      zone: "Westfall (Defias) / The Barrens (Quilboars & Pirates)",
-      rate: "3–6g / timme",
-      desc: "Döda humanoids som droppar silver, gröna items (för Disenchant eller AH) samt Linen och Wool Cloth som alltid säljer dyrt till Tailors och First Aid."
+      title: "1. Defias Humanoids & Pillagers (Moonbrook / Jangolode)",
+      lvl: "12–18",
+      zone: "Westfall (Sydvästra delen)",
+      faction: "Alliance",
+      rate: "4–7g / timme",
+      mobs: "Defias Pillager, Defias Looter, Defias Trapper",
+      drops: "Linen Cloth, Wool Cloth, gröna vapen/rustningar, Magic Dust (från Dust Devils i närheten)",
+      desc: "Bästa tidiga guldfarmen för Alliance. Mycket tät mob-spawn nära Sentinel Hill (vendor & mailbox). Sälj Linen/Wool Cloth i stackar om 20 på AH och disenchanta gröna items."
     },
     {
-      title: "Nivå 22–30: Spider Silk & Light Feather",
-      zone: "Duskwood (Spindlar) / Hillsbrad (Yeti & Harpies)",
-      rate: "8–15g / timme",
-      desc: "Spindlar i Duskwood droppar Spider's Silk som behövs för Tailoring/Leatherworking. Yetis i Hillsbrad droppar Thick/Heavy Leather och bra vendor-skräp."
+      title: "2. Razormane Quilboars & Southsea Pirates",
+      lvl: "12–20",
+      zone: "The Barrens (Öster om Crossroads & söder om Ratchet)",
+      faction: "Horde",
+      rate: "4–8g / timme",
+      mobs: "Razormane Thornweaver, Southsea Brigand, Southsea Cannoneer",
+      drops: "Linen Cloth, Wool Cloth, Heavy Linen Bandage-recept, silver och kistor",
+      desc: "Bästa tidiga guldfarmen för Horde. Du har både Crossroads och Ratchet (med Neutral Auction House, vendor och mailbox) inom 1 minuts löpning."
     },
     {
-      title: "Nivå 32–40: Swamp Jaguars & Rock Elementals (Mount-guld!)",
-      zone: "Swamp of Sorrows / Badlands (Elementals)",
-      rate: "20–35g / timme",
-      desc: "Bästa stället innan nivå 40 för att få ihop 90g till mount: Swamp Jaguars droppar grå tänder/klor som säljer för högt silver hos vendor, och Elementals i Badlands droppar Elemental Earth (extremt dyrt på AH)."
+      title: "3. Venom Web Spiders & Nightbane Worgen",
+      lvl: "22–30",
+      zone: "Duskwood (Nordöstra skogen & Raven Hill)",
+      faction: "Alliance",
+      rate: "10–16g / timme",
+      mobs: "Venom Web Spider, Black Widow Hatchling, Nightbane Shadow Weaver",
+      drops: "Spider's Silk (säljer dyrt på AH!), Wool/Silk Cloth, Gooey Spider Leg (Cooking-quest)",
+      desc: "Spindlar i Duskwood droppar Spider's Silk som Tailors och Leatherworkers behöver hela tiden. Nära Darkshire för snabb försäljning."
     },
     {
-      title: "Nivå 41–50: Tanaris Pirates & Naga",
-      zone: "Tanaris (Lost Rigger Cove) / Feralas (Naga & Yetis)",
+      title: "4. Hillsbrad Yeti Cave & Durnholde Keep",
+      lvl: "23–31",
+      zone: "Hillsbrad Foothills (Norr om Tarren Mill)",
+      faction: "Horde",
+      rate: "10–18g / timme",
+      mobs: "Cave Yeti, Ferocious Yeti, Durnholde Sentry",
+      drops: "Heavy Leather, Thick Leather, Silk Cloth, gröna items och högt vendor-skräp",
+      desc: "Tarren Mill ligger precis intill för Horde! Har du Skinning drar du in massor av Heavy Leather och Silk Cloth samtidigt som du levlar snabbt."
+    },
+    {
+      title: "5. Swamp Jaguars & Sunken Temple Whelps (Bäst för Mount-guld!)",
+      lvl: "34–41",
+      zone: "Swamp of Sorrows (Runt Stonard & norra träsket)",
+      faction: "Horde",
+      rate: "22–35g / timme",
+      mobs: "Swamp Jaguar, Sawtooth Snapper, Dreaming Whelp",
+      drops: "Grå tänder/klor (säljer för extremt högt silver hos vendor!), Thick Leather, Small Flame Sac",
+      desc: "Hordes absolut bästa plats för att tjäna ihop 90g till mount på nivå 40. Stonard ligger mitt i zonen med vendor och repair. Perfekt med Skinning!"
+    },
+    {
+      title: "6. Rock Elementals (Lesser & Greater) — Elemental Earth!",
+      lvl: "36–42",
+      zone: "Badlands (Västra & södra bergspassen: Apocryphan's Rest)",
+      faction: "Båda",
+      rate: "25–45g / timme",
+      mobs: "Lesser Rock Elemental, Rock Elemental, Greater Rock Elemental",
+      drops: "Elemental Earth (extremt dyrt på AH!), Solid Stone, Deep Rock Salt",
+      desc: "Guldgruva för både Alliance (nära Loch Modan) och Horde (nära Kargath). Elemental Earth används till Elemental Sharpening Stones och Nature Protection Potions i raids."
+    },
+    {
+      title: "7. Stranglethorn Vale Panthers, Tigers & Basilisks",
+      lvl: "33–41",
+      zone: "Stranglethorn Vale (Runt Nesingwary's Expedition & TK-ruinerna)",
+      faction: "Alliance",
+      rate: "20–32g / timme",
+      mobs: "Shadowmaw Panther, Elder Stranglethorn Tiger, Ironjaw Basilisk",
+      drops: "Thick/Heavy Leather, grå pälsar/klor med högt vendor-värde, Silk/Mageweave Cloth",
+      desc: "Alliance-spelare har nära till Rebel Camp och Booty Bay. Basilisker i södra STV droppar grå stenar som säljer för 15–25 silver styck hos vendor."
+    },
+    {
+      title: "8. Lost Rigger Cove Pirates (Snabbaste 42–50 Guldfarmen)",
+      lvl: "42–50",
+      zone: "Tanaris (Östra kusten genom pirattunneln)",
+      faction: "Båda",
       rate: "35–55g / timme",
-      desc: "Piraterna i östra Tanaris har låg HP, snabb respawn och droppar Mageweave Cloth, kistor, lockboxes och dyra grå vapen."
+      mobs: "Southsea Freebooter, Southsea Dock Worker, Southsea Swashbuckler",
+      drops: "Mageweave Cloth, Silk Cloth, Locked Junkboxes, grå vapen (30–60s styck) och blå BoE-drops",
+      desc: "Piraterna har låg HP, minimal rustning och extremt snabb respawn. Gadgetzan ligger 2 minuter bort med vendor, bank och Auction House!"
     },
     {
-      title: "Nivå 51–60: Felcloth, Essence & Mount Hyjal",
-      zone: "Felwood (Satyrer) / Winterspring / Mount Hyjal",
-      rate: "60–110g+ / timme",
-      desc: "Satyrer i Felwood droppar Felcloth och Demonic Runes. På nivå 58–60 ger de nya zonerna som Mount Hyjal högt guld per timme från nodes, herbs och elite/rare-mobs."
+      title: "9. Feralas Woodpaw Gnolls & Hatecrest Naga",
+      lvl: "43–50",
+      zone: "Feralas (Isle of Dread & Lower Wilds)",
+      faction: "Båda",
+      rate: "35–50g / timme",
+      mobs: "Hatecrest Warrior/Sorceress, Woodpaw Alpha",
+      drops: "Golden Pearls (från ostron vid kusten – värda 20–40g styck!), Mageweave Cloth, Rugged Leather",
+      desc: "Alliance har Feathermoon Stronghold och Horde har Camp Mojache precis intill. Samla musslor (Big-mouth Clams) längs kusten för chans på Golden Pearl!"
+    },
+    {
+      title: "10. Felwood Satyrs (Jadefire Run & Jaedenar)",
+      lvl: "51–56",
+      zone: "Felwood (Norra & centrala Felwood)",
+      faction: "Båda",
+      rate: "55–85g / timme",
+      mobs: "Jadefire Betrayer, Jadefire Hellcaller, Jadefire Shadowstalker",
+      drops: "Felcloth (mycket dyrt!), Demonic Runes, Runecloth, Major Healing/Mana Potions",
+      desc: "En av spelets mest klassiska guldplatser. Felcloth behövs för Mooncloth och Pre-BiS caster-gear. Både Alliance (Talonbranch) och Horde (Bloodvenom) har flygpunkter i zonen."
+    },
+    {
+      title: "11. Silithus Twilight Cultists & Hive'Ashi",
+      lvl: "55–60",
+      zone: "Silithus (Västra & norra lägren)",
+      faction: "Båda",
+      rate: "65–100g / timme",
+      mobs: "Twilight Avenger, Twilight Geolord, Hive'Ashi Swarmer",
+      drops: "Encrypted Twilight Texts (säljer dyrt på AH), Runecloth, Rich Thorium Veins i grottorna",
+      desc: "Hög efterfrågan på Encrypted Twilight Texts för Cenarion Circle reputation. Cenarion Hold ligger mitt i zonen."
+    },
+    {
+      title: "12. Mount Hyjal & Winterspring High-End Nodes",
+      lvl: "58–60",
+      zone: "Mount Hyjal (Ny Forever-zon) & Winterspring (Darkwhisper Gorge)",
+      faction: "Båda",
+      rate: "80–120g+ / timme",
+      mobs: "Hyjal Demons/Elementals, Winterspring Frostsaber/Owlbeasts",
+      drops: "Essence of Water/Air/Fire, Black Lotus, Dreamfoil, Thorium, Rugged Leather",
+      desc: "På nivå 58–60 är Mount Hyjal och Winterspring guldgruvor i WoW: Forever tack vare täta herb/mining-nodes och höglevel-drops."
     }
   ],
 
@@ -1078,48 +1306,57 @@ const DATA = {
     {
       name: "Skinning + Mining / Herbalism (Bästa kombon 1–60)",
       tag: "Ren Guldmaskin",
-      desc: "Plocka två gathering-professions medan du levlar. Sälj allt råmaterial på Auction House och köp ditt mount direkt på nivå 40.",
+      desc: "Plocka två gathering-professions medan du levlar. Du behöver aldrig lägga guld på att levla upp yrket – allt är ren vinst på Auction House.",
       tips: [
-        "Skinning: Ger gratis extra silver på varje djur du ändå dödar i quests. Heavy, Thick och Rugged Leather säljer alltid.",
-        "Herbalism: Swiftthistle (från Briarthorn/Mageroyal på låg nivå!), Fadeleaf, Gromsblood och Dreamfoil är guldgruvor.",
-        "Mining: Tin, Iron, Mithril och Thorium är dyra hela vägen eftersom Engineers och Blacksmiths köper upp allt."
+        "Skinning (1–300): Ger gratis extra silver på varje beast i quests. Thick Leather (lv 30–45) och Rugged Leather (lv 45–60) säljer i stora volymer.",
+        "Herbalism (1–300): Swiftthistle (droppar från Briarthorn & Mageroyal redan vid skill 50–70!) säljer för guld redan i Barrens/Westfall. Senare: Fadeleaf, Blindweed, Gromsblood och Dreamfoil.",
+        "Mining (1–300): Smält alltid malm till Bars (Tin, Iron, Mithril, Thorium) och sälj stackar om 20 på AH – de säljer snabbare och dyrare än rå malm."
       ]
     },
     {
-      name: "Tailoring + Enchanting (Bäst för Casters & Väskor)",
-      tag: "Självförsörjande",
-      desc: "Kräver inga gathering-professions! Gör tygkläder av cloth du lootar och kör Disenchant på allt grönt/blått som inte säljer på AH.",
+      name: "Tailoring + Enchanting (Bäst för Cloth-klasser)",
+      tag: "Ingen Gathering krävs",
+      desc: "Använd allt tyg (Linen, Wool, Silk, Mageweave, Runecloth) du lootar från humanoids för att sy items och disenchanta dem.",
       tips: [
-        "Tillverka 10-slot (Wool), 12-slot (Silk) och 14-slot (Mageweave) väskor och sälj på AH.",
-        "Enchanting: Lesser/Greater Magic Essence och Strange/Soul Dust säljer ofta för mer på AH än själva vapnet."
+        "Väskor (Bags): Sy 10-slot (Woolen Bag, skill 80), 12-slot (Silk Pack, skill 150) och 14-slot (Mageweave Bag, skill 225) – spelare köper alltid väskor!",
+        "Enchanting Disenchant: Skicka alla gröna BoE-vapen/rustningar från dina karaktärer till din Enchanter. Strange Dust, Greater Magic Essence och Vision/Illusion Dust säljer dyrt på AH."
       ]
     },
     {
-      name: "Alchemy (Med Herbalism)",
-      tag: "Hög efterfrågan",
-      desc: "Alla spelare köper Healing/Mana Potions, Swiftness Potions och Elixirs under leveling och raids.",
+      name: "Alchemy (Kombinera med Herbalism)",
+      tag: "Stabil Endgame-vinst",
+      desc: "Potions och Elixirs förbrukas varje minut under leveling, PvP och raids.",
       tips: [
-        "Swiftness Potion (Swiftthistle + Briarthorn) kan tillverkas redan vid skill 60 och säljer för bra guld.",
-        "Free Action Potion och Elixir of Mongoose ger stabil vinst på högre nivåer."
+        "Swiftness Potion (skill 60): Görs av Swiftthistle + Briarthorn – säljer dyrt till PvP-spelare och speed-levelers.",
+        "Free Action Potion (skill 150): Görs av Blackmouth Oil + Stranglekelp – alltid efterfrågad.",
+        "Transmute: Arcanite (skill 275): Omvandla Thorium Bar + Arcane Crystal till Arcanite Bar var 48:e timme för 15–30g i ren vinst utan ansträngning."
       ]
     },
     {
-      name: "Cooking & Fishing (Sekundära — MÅSTE i Forever!)",
+      name: "Cooking & Fishing (Sekundära — MÅSTE i WoW: Forever!)",
       tag: "+5 % XP-Buff",
-      desc: "I WoW: Forever ger lagad mat +5 % XP i 30 minuter utöver Well Fed-stats! Använd Camp-funktionen för att laga mat var som helst.",
+      desc: "I WoW: Forever ger lagad mat +5 % XP-bonus i 30 minuter utöver Well Fed-stats. Använd Camp-funktionen för att laga mat var som helst i världen!",
       tips: [
-        "Sälj stackar av nivåanpassad XP-mat på Auction House till spelare som vill levla snabbare.",
-        "Fiska i Wreckage/Floating Debris-stim i Tanaris, Stranglethorn och Azshara för kistor med boltar av tyg, läder och potions."
+        "Sälj stackar av XP-mat (t.ex. Spider Sausage, Soothing Turtle Bisque, Tender Wolf Steak) på AH till spelare som levlar.",
+        "Fiske i vrakstim (Floating Debris / School of Fish) längs kusterna i Stranglethorn, Tanaris, Feralas och Azshara ger vattentäta kistor med tygrullar, läder och potions."
       ]
     },
     {
-      name: "Leatherworking / Blacksmithing / Engineering",
-      tag: "Gear & Verktyg",
-      desc: "Tillverka egen utrustning eller sälj nyckelitems på AH.",
+      name: "Engineering (Bäst för PvP & Tanks/Hunters)",
+      tag: "Nytta & Verktyg",
+      desc: "Ger dig Target Dummies (räddar ditt liv vid överpulls), Iron Grenades (AoE-stun) och kikarsikten (Scopes) till Hunters.",
       tips: [
-        "Leatherworking: Nightscape Tunic och Wicked Leather Headband ger bra vinst hos vendor/AH.",
-        "Blacksmithing: Sharpening Stones och Weightstones säljer bra till Warriors/Rogues.",
-        "Engineering: Target Dummies, Iron Grenades och kikarsikten (Scopes) till Hunters är storsäljare."
+        "Tillverka Deadly Scope (skill 180) och Sniper Scope (skill 240) och sälj på AH till Hunters.",
+        "Goblin Jumper Cables (skill 165) låter dig återuppliva healers i dungeons även om du är Rogue, Warrior eller Hunter!"
+      ]
+    },
+    {
+      name: "Blacksmithing & Leatherworking",
+      tag: "Gear & Consumables",
+      desc: "Starkast om du tillverkar förbrukningsvaror och eftertraktade rustningsdelar.",
+      tips: [
+        "Blacksmithing: Heavy/Solid Sharpening Stones och Weightstones säljer bra till Warriors och Rogues. Mithril Spurs (+4 % mount speed) är alltid populära.",
+        "Leatherworking: Nightscape Tunic (skill 205) och Wicked Leather Headband (skill 250) ger ofta högre pris hos vendor än materialkostnaden på AH (vendor shuffle)."
       ]
     }
   ],
@@ -1128,12 +1365,12 @@ const DATA = {
     {
       title: "1. Camp-systemet (Nytt i WoW: Forever)",
       badge: "Forever-exklusivt",
-      desc: "Du kan slå läger (Camp) ute i vildmarken för att vila, laga XP-mat och återhämta dig utan att behöva springa hela vägen tillbaka till en stad."
+      desc: "Du kan slå läger (Camp) ute i vildmarken för att vila, laga XP-mat och återhämta HP/Mana utan att behöva springa tillbaka till ett Inn."
     },
     {
       title: "2. Legacy Perks (Från nivå 25+)",
       badge: "Account-wide",
-      desc: "När du når högre nivåer låser du upp Legacy Perks för dina karaktärer: 'Talented' (ger talent points redan från nivå 5!), 'Well Rested' (snabbare rested XP) och 'Thrill of Adventure' (läker HP/Mana efter kills)."
+      desc: "Lås upp permanenta fördelar för dina alts: 'Talented' (ger talent points redan från nivå 5!), 'Well Rested' (snabbare rested XP) och 'Thrill of Adventure' (läker HP/Mana efter kills)."
     },
     {
       title: "3. Logga alltid ut i ett Inn eller en Huvudstad",
@@ -1158,7 +1395,7 @@ const DATA = {
   ]
 };
 
-const STORAGE_KEY = "wow_forever_companion_v2";
+const STORAGE_KEY = "wow_forever_companion_v3";
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
 if (!state.selectedClass) state.selectedClass = "warlock";
 if (!state.selectedSpec) state.selectedSpec = {};
@@ -1213,7 +1450,12 @@ function renderClassDetail() {
     <div class="spec-tabs">
       ${cls.specs.map((s, idx) => `<button class="spec-btn ${idx === specIdx ? "active" : ""}" onclick="selectSpec('${cls.id}', ${idx})">${s.name}</button>`).join("")}
     </div>
-    <p style="font-size:0.88rem; color:var(--text-main); margin-bottom:6px;">${spec.summary}</p>
+    <p style="font-size:0.88rem; color:var(--text-main); margin-bottom:10px;">${spec.summary}</p>
+    <div class="spec-meta-grid">
+      <div class="meta-box"><strong>⚔️ Rotation &amp; Spelstil</strong>${spec.rotation}</div>
+      <div class="meta-box"><strong>📊 Stat- &amp; Vapenprio</strong>${spec.stats}</div>
+      <div class="meta-box"><strong>💡 Pet / Klass-tips</strong>${spec.pet}</div>
+    </div>
     <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--text-muted);">
       <span>Talent-framsteg (Nivå 10–60)</span>
       <span>${doneCount} / ${totalSteps} steg (${pct}%)</span>
@@ -1252,8 +1494,11 @@ function renderRaces() {
 function renderDungeons() {
   const q = document.getElementById("dungeonSearch").value.toLowerCase();
   const f = document.getElementById("dungeonFilter").value;
+  const fac = document.getElementById("dungeonFactionFilter").value;
   const filtered = DATA.dungeons.filter(d => {
-    if (!(d.name.toLowerCase().includes(q) || d.zone.toLowerCase().includes(q) || d.desc.toLowerCase().includes(q))) return false;
+    const hay = `${d.name} ${d.zone} ${d.desc} ${d.quests} ${d.loot}`.toLowerCase();
+    if (!hay.includes(q)) return false;
+    if (fac !== "all" && d.faction !== fac && d.faction !== "Båda") return false;
     const minLvl = parseInt(d.lvl.split("–")[0], 10);
     if (f === "forever") return d.isNew;
     if (f === "10-29") return minLvl <= 29;
@@ -1261,28 +1506,69 @@ function renderDungeons() {
     if (f === "46-60") return minLvl >= 46;
     return true;
   });
-  document.getElementById("dungeonsGrid").innerHTML = filtered.map(d => `
-    <div class="card ${d.isNew ? "forever-highlight" : ""}">
-      <div class="card-top"><h3>${d.name}</h3><span class="pill gold">Lv ${d.lvl}</span></div>
-      <div style="display:flex; gap:6px; flex-wrap:wrap;">
-        <span class="pill">📍 ${d.zone}</span>
-        ${d.isNew ? `<span class="pill forever">✨ Ny i WoW: Forever</span>` : ""}
-      </div>
-      <p>${d.desc}</p>
-    </div>`).join("");
+  document.getElementById("dungeonsGrid").innerHTML = filtered.map(d => {
+    const facClass = d.faction === "Alliance" ? "alliance" : d.faction === "Horde" ? "horde" : "neutral";
+    return `
+      <div class="card ${d.isNew ? "forever-highlight" : ""}">
+        <div class="card-top"><h3>${d.name}</h3><span class="pill gold">Lv ${d.lvl}</span></div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <span class="pill ${facClass}">${d.faction}</span>
+          <span class="pill">📍 ${d.zone}</span>
+          ${d.isNew ? `<span class="pill forever">✨ Ny i WoW: Forever</span>` : ""}
+        </div>
+        <p>${d.desc}</p>
+        <div class="detail-strip"><span>📜 Quests:</span> ${d.quests}</div>
+        <div class="detail-strip"><span>🗡️ Nyckel-loot:</span> ${d.loot}</div>
+      </div>`;
+  }).join("");
 }
 
 document.getElementById("dungeonSearch").addEventListener("input", renderDungeons);
 document.getElementById("dungeonFilter").addEventListener("change", renderDungeons);
+document.getElementById("dungeonFactionFilter").addEventListener("change", renderDungeons);
 
-function renderGoldAndProfessions() {
-  document.getElementById("goldSpotsGrid").innerHTML = DATA.goldSpots.map(g => `
-    <div class="card">
-      <div class="card-top"><h3>${g.title}</h3><span class="pill gold">${g.rate}</span></div>
-      <div style="font-size:0.8rem; color:var(--gold);">📍 ${g.zone}</div>
-      <p>${g.desc}</p>
-    </div>`).join("");
+function renderGoldSpots() {
+  const q = document.getElementById("goldSearch").value.toLowerCase();
+  const fac = document.getElementById("goldFactionFilter").value;
+  const lvlF = document.getElementById("goldLevelFilter").value;
 
+  const filtered = DATA.goldSpots.filter(g => {
+    const hay = `${g.title} ${g.zone} ${g.mobs} ${g.drops} ${g.desc}`.toLowerCase();
+    if (!hay.includes(q)) return false;
+    if (fac !== "all" && g.faction !== fac && g.faction !== "Båda") return false;
+    const minLvl = parseInt(g.lvl.split("–")[0], 10);
+    if (lvlF === "10-29") return minLvl <= 29;
+    if (lvlF === "30-40") return minLvl >= 30 && minLvl <= 40;
+    if (lvlF === "41-52") return minLvl >= 41 && minLvl <= 52;
+    if (lvlF === "53-60") return minLvl >= 53;
+    return true;
+  });
+
+  document.getElementById("goldSpotsGrid").innerHTML = filtered.map(g => {
+    const facClass = g.faction === "Alliance" ? "alliance" : g.faction === "Horde" ? "horde" : "neutral";
+    return `
+      <div class="card">
+        <div class="card-top">
+          <h3>${g.title}</h3>
+          <span class="pill gold">${g.rate}</span>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <span class="pill ${facClass}">${g.faction === "Båda" ? "Alliance & Horde" : g.faction}</span>
+          <span class="pill">Lv ${g.lvl}</span>
+          <span class="pill">📍 ${g.zone}</span>
+        </div>
+        <p>${g.desc}</p>
+        <div class="detail-strip"><span>👹 Mobs:</span> ${g.mobs}</div>
+        <div class="detail-strip"><span>💎 Drops:</span> ${g.drops}</div>
+      </div>`;
+  }).join("");
+}
+
+document.getElementById("goldSearch").addEventListener("input", renderGoldSpots);
+document.getElementById("goldFactionFilter").addEventListener("change", renderGoldSpots);
+document.getElementById("goldLevelFilter").addEventListener("change", renderGoldSpots);
+
+function renderProfessions() {
   document.getElementById("professionsGrid").innerHTML = DATA.professions.map(p => `
     <div class="card">
       <div class="card-top"><h3>${p.name}</h3><span class="pill forever">${p.tag}</span></div>
@@ -1299,7 +1585,7 @@ function renderTips() {
     </div>`).join("");
 }
 
-renderClassBar(); renderClassDetail(); renderRaces(); renderDungeons(); renderGoldAndProfessions(); renderTips();
+renderClassBar(); renderClassDetail(); renderRaces(); renderDungeons(); renderGoldSpots(); renderProfessions(); renderTips();
 </script>
 </body>
 </html>
